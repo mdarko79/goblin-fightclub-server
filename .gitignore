@@ -1,0 +1,28 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn.lock
+package-lock.json
+
+# Środowisko
+.env
+.env.local
+.env.development
+.env.production
+
+# Logi
+logs/
+*.log
+*.log.*
+
+# Foldery tymczasowe
+dist/
+build/
+coverage/
+
+# Pliki edytora
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
